@@ -602,14 +602,13 @@ class quizPatenteB:
 
     def vai_a_domanda(self, numero_domanda):
         # Elimina il testo se esiste
-        if hasattr(self, "testo") and self.testo.winfo_exists():
+        if hasattr(self, "testo"):
             self.testo.destroy()
 
         # Elimina l'immagine se esiste
         if (
             hasattr(self, "immagine")
             and self.immagine is not None
-            and self.immagine.winfo_exists()
         ):
             self.immagine.destroy()
 
@@ -622,14 +621,13 @@ class quizPatenteB:
     def avanti(self):
         if self.domanda_corrente < len(self.domande) - 1:
             # Elimina il testo se esiste
-            if hasattr(self, "testo") and self.testo.winfo_exists():
+            if hasattr(self, "testo"):
                 self.testo.destroy()
 
             # Elimina l'immagine se esiste
             if (
                 hasattr(self, "immagine")
                 and self.immagine is not None
-                and self.immagine.winfo_exists()
             ):
                 self.immagine.destroy()
 
@@ -641,14 +639,13 @@ class quizPatenteB:
     def indietro(self):
         if self.domanda_corrente > 0:
             # Elimina il testo se esiste
-            if hasattr(self, "testo") and self.testo.winfo_exists():
+            if hasattr(self, "testo"):
                 self.testo.destroy()
 
             # Elimina l'immagine se esiste
             if (
                 hasattr(self, "immagine")
                 and self.immagine is not None
-                and self.immagine.winfo_exists()
             ):
                 self.immagine.destroy()
 
